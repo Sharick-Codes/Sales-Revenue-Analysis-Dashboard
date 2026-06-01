@@ -1,0 +1,13 @@
+date,quantity,revenue,product,region
+2026-05-01,5,7500.00,Laptop,North
+2026-05-01,14,350.00,Mouse,South
+2026-05-02,3,1800.00,Monitor,East
+2026-05-02,8,400.00,Keyboard,West
+2026-05-03,12,300.00,Mouse,North
+2026-05-03,4,6000.00,Laptop,East
+2026-05-04,6,3600.00,Monitor,West
+2026-05-04,10,500.00,Keyboard,South
+2026-05-05,2,3000.00,Laptop,West
+2026-05-05,20,500.00,Mouse,South
+2026-05-06,5,3000.00,Monitor,North
+2026-05-06,15,750.00,Keyboard,East
